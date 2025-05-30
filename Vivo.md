@@ -27,6 +27,8 @@ git clone https://github.com/tomasbagu/FinalProyect.git
 yarn            # o npm install
 expo start      # corre Metro Bundler
 
+```
+
 # Estructura del proyecto
 
 FINALPROYECT/
