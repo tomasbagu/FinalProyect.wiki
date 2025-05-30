@@ -11,8 +11,6 @@
 
 La inspiración nace del cuidado diario de mi abuela de 96 años y del deseo de ofrecer un envejecimiento digno, seguro y activo.
 
----
-
 ## Instalación y primeros pasos
 
 ### Requisitos
@@ -72,6 +70,9 @@ FINALPROYECT/
 ├─ scripts/            
 ├─ node_modules/
 └─ .gitignore
+
+
+
 
 # Arquitectura técnica
 
