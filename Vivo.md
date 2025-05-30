@@ -26,11 +26,11 @@ La inspiración nace del cuidado diario de mi abuela de 96 años y del deseo de 
 git clone https://github.com/tomasbagu/FinalProyect.git
 yarn            # o npm install
 expo start      # corre Metro Bundler
-
+```
 
 
 # Estructura del proyecto
-
+```bash
 FINALPROYECT/
 ├─ .expo/
 ├─ .vscode/
@@ -72,8 +72,6 @@ FINALPROYECT/
 ├─ scripts/            
 ├─ node_modules/
 └─ .gitignore
-
-
 ```
 
 # Arquitectura técnica
