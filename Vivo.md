@@ -73,7 +73,7 @@ FINALPROYECT/
 ├─ node_modules/
 └─ .gitignore
 
-## Arquitectura técnica
+# Arquitectura técnica
 
 | Capa            | Tecnología                  | Descripción                                           |
 | --------------- | --------------------------- | ----------------------------------------------------- |
